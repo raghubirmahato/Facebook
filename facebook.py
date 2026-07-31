@@ -380,7 +380,7 @@ if __name__ == '__main__':
     # Print the banner
     print(colored("*" * 50, "magenta"))
     print(colored("*" + " " * 48 + "*", "magenta"))
-    print(colored("*", "magenta"), colored(" " * 18 + "Royal_Hacker" + " " * 16, "yellow"), colored("*", "magenta"))
+    print(colored("*", "magenta"), colored(" " * 20 + "Hack_Dev" + " " * 18, "yellow"), colored("*", "magenta"))
     print(colored("*" + " " * 48 + "*", "magenta"))
     print(colored("*" * 50, "magenta"))
     print(colored("*   Developed by Raghubir Raj Mahato             *", "cyan"))
