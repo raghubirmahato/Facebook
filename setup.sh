@@ -11,13 +11,6 @@ sudo apt update
 # Install required packages
 sudo apt install -y python3 python3-pip tesseract-ocr tesseract-ocr-eng
 
-# Install Chromium (replace with your preferred browser if not using Chromium)
-sudo apt install chromium
-sudo apt install chromium-common
-sudo apt install chromium-driver
-sudo apt install chromium-l10n
-sudo apt install chromium-sandbox
-sudo apt install chromium-shell
 
 
 # Install Python dependencies
