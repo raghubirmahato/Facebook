@@ -9,11 +9,9 @@ Advanced Facebook login automation & credential testing tool built with Selenium
 
 ## Features
 
-- Automated Facebook login attempts
-- CAPTCHA solving using Tesseract OCR
+- Automated Facebook login attempts- CAPTCHA solving using Tesseract OCR
 - Multi-threaded password testing
 - Random user-agent rotation
-- Anti-bot detection bypass (`AutomationControlled` disabled)
 - Network / timeout / locked account handling
 - Username generator (phone number style)
 - Results stored in SQLite database
